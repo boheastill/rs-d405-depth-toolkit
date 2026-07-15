@@ -1,0 +1,15 @@
+
+  density = whole frame;  MAE* = on the pixels the naive baseline measured (fair)
+
+method                                density  MAE(mm)*    150 mm box    250 mm box    400 mm box  500 mm plane
+---------------------------------------------------------------------------------------------------------------
+Single raw frame                        66.8%    3.4       0.9         1.7         2.6         4.2     
+Naive temporal mean (baseline)          94.0%    1.5       1.6         1.5         0.9         1.6     
+Principled pipeline (this toolkit)     100.0%    1.5       1.2         1.5         1.5         1.6     
+
+Density recovered by the pipeline: 94.0% (naive) -> 100.0% (principled).
+  of which 6.0% of the frame is hole-filled *estimate* (confidence-flagged, not a measurement).
+
+Depth-units audit (the 'inconsistency' to catch):
+  correct D405 scale (0.0001): MAE    1.5 mm
+  wrong D435 scale   (0.001) : MAE 3584.7 mm  <- 10x, silent
