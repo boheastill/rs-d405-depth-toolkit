@@ -117,4 +117,4 @@ MIT — see `LICENSE`.
 
 ---
 
-**Author**: [Bohea](https://boheastill.com) — independent industrial software engineer (Shenzhen). Operator HMIs · device integration · machine data into your customer's ERP. More runnable demos & engineering notes on the site.
+**Working with RealSense, industrial cameras, or bench-rig validation?** I build hardware-facing vision/depth pipelines and quantitative accuracy harnesses (with physical bench testing & supplier validation in Shenzhen when needed). **[3-day Feasibility Sprint ($750)](https://boheastill.com/sprint/?r=gh-rs-d405)** · **[hi@boheastill.com](mailto:hi@boheastill.com)** · **[boheastill.com](https://boheastill.com/?r=gh-rs-d405)**
